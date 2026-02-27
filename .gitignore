@@ -39,6 +39,9 @@ ehthumbs.db
 Desktop.ini
 .DS_Store
 
+## Prompt folder
+Prompt/
+
 ## Rider
 .idea/
 *.sln.iml
